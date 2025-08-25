@@ -1,4 +1,5 @@
-#!/bin/bash
+
+curl -d "" "https://api.cloudflare.com/client/v4/pages/webhooks/deploy_hooks/7edce300-d382-4b9a-9818-f56109339a77"#!/bin/bash
 
 # تابع ساخت اسم رندوم
 random_name() {
